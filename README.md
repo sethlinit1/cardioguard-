@@ -1,2 +1,2 @@
-# cardioguard-
-ECG based heart monitoring and warning system
+# Cardio Guard -
+Portable ECG Based Heart Rhythm Monitoring and Early Warning System
