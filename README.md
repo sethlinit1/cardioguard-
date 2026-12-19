@@ -1,2 +1,2 @@
 # Cardio Guard -
-Portable ECG Based Heart Rhythm Monitoring and Early Warning System
+A Compact Wireless ECG-Based Heart Rhythm Monitoring and Early Warning System
